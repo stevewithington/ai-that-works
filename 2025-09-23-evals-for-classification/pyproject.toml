@@ -14,14 +14,14 @@ dependencies = [
     "pandas>=2.3.2",
     "plotly>=6.3.0",
     "pydantic-settings>=2.10.1",
-    "python-dotenv>=1.1.0",
+    "python-dotenv>=1.2.2",
     "streamlit>=1.49.1",
 ]
 
 [project.optional-dependencies]
 dev = [
     "pyright>=1.1.405",
-    "pytest>=8.4.2",
+    "pytest>=9.0.3",
     "ruff>=0.4.0",
 ]
 
@@ -54,5 +54,5 @@ docstring-code-format = true
 
 [dependency-groups]
 dev = [
-    "pytest>=8.4.2",
+    "pytest>=9.0.3",
 ]
